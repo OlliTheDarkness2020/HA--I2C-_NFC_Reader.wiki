@@ -1,1 +1,57 @@
-Welcome to the HA--I2C-_NFC_Reader wiki!
+# NFC Reader (I2C)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/OlliTheDarkness2020/HA--I2C-_NFC_Reader/main/assets/icon.svg" width="88" height="88" alt="NFC Reader (I2C)">
+</p>
+
+**PN532 NFC reader over I2C for Home Assistant** – Tags scannen, NDEF lesen und lokale Automatisierungen auslösen.
+
+## Überblick
+
+Die Integration `nfc_reader_i2c` verbindet Home Assistant mit einem PN532 im I2C-Modus. Sie pollt passive ISO-14443-A-Tags, liest optional NDEF und führt pro Tag eine oder mehrere Home-Assistant-Aktionen aus.
+
+| Komponente | Aufgabe |
+|---|---|
+| `custom_components/nfc_reader_i2c` | Integration: PN532-Protokoll, NDEF, Entitäten, Zuordnungen, Feedback |
+| `nfc_reader_i2c_bridge` | Optionales HAOS-Add-on: I2C- und GPIO-Zugriff über das Supervisor-Netzwerk |
+
+## Schnellstart
+
+1. PN532 auf **I2C** stellen (`SEL0=1`, `SEL1=0`) und mit **3,3 V** verkabeln.
+2. I2C aktivieren; `sudo i2cdetect -y 1` muss den Leser unter `24` zeigen.
+3. Unter **Home Assistant OS** das [Bridge-Add-on](Add-on-Bridge) installieren.
+4. Integration über den Marketplace installieren und einrichten.
+5. Eine [Tag-Zuordnung](Tag-Zuordnungen) anlegen und den Tag auflegen.
+
+## Betriebsarten
+
+| Modus | Typische Installation | I2C-Zugriff |
+|---|---|---|
+| **Direct I2C** | Supervised oder Container | Der Core-Container öffnet `/dev/i2c-1` selbst. |
+| **HAOS-Bridge** | Home Assistant OS | Das Add-on öffnet I2C und GPIO. |
+
+## Funktionen
+
+- PN532 über I2C, Bus und Adresse in der GUI konfigurierbar
+- Tag-Zuordnungen mit beliebigen Home-Assistant-Aktionen
+- NDEF-Text, URI und MIME-Text für NFC Forum Type 2
+- Optionaler NDEF-Filter pro Zuordnung
+- Debug-Modus ohne Aktionen, Events oder Feedback
+- Buzzer/LED über PN532-GPIO oder Raspberry Pi GPIO
+- Live-Optionen, Diagnose und automatische Wiederverbindung
+
+## Wiki
+
+- [Installation](Installation)
+- [Hardware](Hardware)
+- [Einrichtung und Optionen](Einrichtung-und-Optionen)
+- [Tag-Zuordnungen](Tag-Zuordnungen)
+- [Entitäten, Events und Dienste](Entitaeten-Events-und-Dienste)
+- [NDEF](NDEF)
+- [Fehlerbehebung](Fehlerbehebung)
+- [Diagnose](Diagnose)
+- [Add-on-Bridge](Add-on-Bridge)
+- [Entwicklung](Entwicklung)
+
+> [!TIP]
+> Unter Home Assistant OS ist die Bridge der empfohlene Weg. Sie vermeidet, dass der Core-Container privilegiert werden muss.

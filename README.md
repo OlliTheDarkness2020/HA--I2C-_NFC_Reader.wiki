@@ -18,7 +18,7 @@ Willkommen beim **NFC Reader (I2C)**. Die Integration bindet einen PN532-NFC-Les
 | [NDEF](NDEF) | Unterstützte Tags, Records, Grenzen und Fehler |
 | [Fehlerbehebung](Fehlerbehebung) | I2C-, PN532-, NDEF- und Feedback-Probleme |
 | [Diagnose](Diagnose) | Diagnose-Download und Logs |
-| [Add-on-Bridge](Add-on-Bridge) | HAOS-Bridge, API und Sicherheit |
+| [Bridge-App](Add-on-Bridge) | HAOS-Bridge, API und Sicherheit |
 | [Entwicklung](Entwicklung) | Architektur, Tests und CI |
 
 ## Schnellzugriff
@@ -26,16 +26,16 @@ Willkommen beim **NFC Reader (I2C)**. Die Integration bindet einen PN532-NFC-Les
 - **Neu hier?** → [Installation](Installation) und [Schnellstart](Home#schnellstart)
 - **Kein Leser gefunden?** → [Fehlerbehebung](Fehlerbehebung)
 - **Tag reagiert nicht?** → [Tag-Zuordnungen](Tag-Zuordnungen)
-- **Home Assistant OS?** → [Add-on-Bridge](Add-on-Bridge)
+- **Home Assistant OS?** → [Bridge-App](Add-on-Bridge)
 
 ## Kompatibilität
 
 | Komponente | Stand |
 |---|---|
-| Integration | `nfc_reader_i2c` 0.4.4 |
+| Integration | `nfc_reader_i2c` 0.4.5 |
 | Home Assistant | 2026.11 oder neuer |
 | Python | von Home Assistant bereitgestellt (>= 3.14) |
 | Getestet mit | Python 3.15, 109 Unit-Tests |
-| Add-on | `nfc_reader_i2c_bridge` für Home Assistant OS |
+| Bridge-App | `nfc_reader_i2c_bridge` für Home Assistant OS |
 
 Die maßgebliche, zweisprachige Gesamtdokumentation bleibt die [README](https://github.com/OlliTheDarkness2020/HA--I2C-_NFC_Reader/blob/main/README.md).

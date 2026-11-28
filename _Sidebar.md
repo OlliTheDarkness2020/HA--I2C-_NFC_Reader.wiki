@@ -9,7 +9,7 @@
 - [NDEF](NDEF)
 - [Fehlerbehebung](Fehlerbehebung)
 - [Diagnose](Diagnose)
-- [Add-on-Bridge](Add-on-Bridge)
+- [Bridge-App](Add-on-Bridge)
 - [Entwicklung](Entwicklung)
 
 ---

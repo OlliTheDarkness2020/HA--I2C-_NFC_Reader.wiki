@@ -18,6 +18,10 @@ Unter Home Assistant OS sieht der Core-Container `/dev/i2c-1` normalerweise nich
 1. **Einstellungen → Apps → App installieren**.
 2. Drei-Punkte-Menü → **Repositories** → `https://github.com/OlliTheDarkness2020/HA--I2C-_NFC_Reader`.
 3. **NFC Reader (I2C) Bridge** installieren.
+
+   > [!TIP]
+   > Wird die App nicht angezeigt, im App Store die Repositories neu laden oder Home Assistant neu starten.
+
 4. Unter **Konfiguration** Geräte und Adresse auswählen.
 5. Bridge-App starten.
 
@@ -71,8 +75,8 @@ Die Supervisor-API wird nur für die automatische Erkennung benötigt (`hassio_a
 
 | Komponente | Version |
 |---|---|
-| Integration | 0.4.5 |
-| Bridge-App | 0.2.0 |
+| Integration | 0.4.6 |
+| Bridge-App | 0.2.1 |
 
 ## Nächste Schritte
 
